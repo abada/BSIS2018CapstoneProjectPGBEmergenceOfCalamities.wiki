@@ -1,0 +1,1 @@
+Good day, this project is intended for school purposes. Not for open-source application. So please delete the repo right now!!!!!!!!!!!!!!!!!!!!!!!!!!!!
